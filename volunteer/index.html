@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>일요일 봉사 가이드 · Yoojun &amp; Dad</title>
+  <meta name="description" content="초등학생 아들과 일요일마다 함께할 수 있는 용인 봉사활동 정리 — 2027년 1월 1일 기준.">
+  <link rel="canonical" href="https://son.eun-ho.com/volunteer/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --ink: #1d1d1f;
+      --muted: #626269;
+      --faint: #8e8e96;
+      --accent: #0066d8;
+      --accent-dark: #005fd4;
+      --line: #e6e6eb;
+      --soft: #eef4fc;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box }
+    html { scroll-behavior: smooth }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Pretendard Variable", "Pretendard", "Noto Sans KR", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      word-break: keep-all;
+    }
+    main { width: min(890px, 90%); margin: 0 auto; padding: 68px 0 36px }
+    h1, h2, h3 { margin: 0; line-height: 1.3 }
+    p { margin: 0 }
+    a { color: inherit; text-decoration: none }
+    a:hover { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 4px }
+    .link { color: var(--accent); font-weight: 500; overflow-wrap: anywhere }
+    .link:hover { color: var(--accent-dark) }
+
+    /* Header */
+    .site-head {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 18px 24px;
+      margin-bottom: 26px;
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: clamp(28px, 4.8vw, 42px);
+      font-weight: 700;
+      letter-spacing: -.012em;
+      line-height: 1.2;
+    }
+    .site-head nav {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      font-size: 13px;
+      padding: 10px 0 10px 22px;
+      border-left: 1px solid #d3d3d8;
+      white-space: nowrap;
+    }
+    .lede { font-size: 17px; color: #3e3e44 }
+    .lede strong { color: var(--ink); font-weight: 600 }
+    .stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .stamp::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent) }
+
+    /* Jump chips */
+    .jump {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 26px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .jump a {
+      display: inline-block;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+    .jump a:hover { color: var(--accent-dark); border-color: #c9dcf5; text-decoration: none }
+
+    /* Sections */
+    section { margin-top: 44px; scroll-margin-top: 24px }
+    .sec-label {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin: 0 0 14px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .085em;
+    }
+    .sec-label .idx { font-family: Inter, sans-serif; font-size: 12px; color: #a0a0a8; letter-spacing: .04em }
+    .sec-note { margin: -4px 0 14px; color: var(--muted); font-size: 14px }
+
+    /* Cards */
+    .card {
+      background: var(--card);
+      padding: 22px 26px;
+      border-radius: var(--radius);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, .03);
+    }
+    .card + .card { margin-top: 14px }
+
+    /* Summary */
+    .summary-lead { font-size: 17px; color: #3e3e44 }
+    .summary-lead strong { color: var(--ink); font-weight: 600 }
+    .check-list { margin: 18px 0 0; padding: 18px 0 0; border-top: 1px solid var(--line); list-style: none; display: grid; gap: 12px }
+    .check-list li { position: relative; padding-left: 22px; font-size: 15px; color: #3e3e44 }
+    .check-list li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: .62em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .check-list strong { color: var(--ink); font-weight: 600 }
+
+    .glance { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px }
+    .glance-item { padding: 16px 18px; border-radius: 14px; background: #f7f9fc; border: 1px solid #e7eef8 }
+    .glance-item strong { display: block; margin-top: 8px; font-size: 16px; font-weight: 600 }
+    .glance-item p { margin-top: 4px; color: var(--muted); font-size: 13.5px; line-height: 1.55 }
+
+    /* Tags */
+    .tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.5;
+      letter-spacing: .01em;
+      white-space: nowrap;
+    }
+    .tag.ok { background: #e7f3ff; color: #0058bd }
+    .tag.ask { background: #fff3df; color: #7d560a }
+    .tag.no { background: #ececf0; color: #5d5d66 }
+    .tag.warn { background: #ffeceb; color: #a12820 }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px }
+
+    /* Program cards */
+    .program { padding: 26px 28px 24px }
+    .prog-head { display: flex; align-items: flex-start; gap: 14px }
+    .mark {
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-family: Inter, sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .prog-head h3 { font-size: 20px; font-weight: 700; letter-spacing: -.01em }
+    .prog-head .sub { display: block; margin-top: 3px; color: var(--muted); font-size: 14px; font-weight: 500 }
+    .facts {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 11px 18px;
+      margin: 20px 0 0;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: 15px;
+    }
+    .facts dt { color: var(--muted); font-size: 13px; font-weight: 600; padding-top: 2px; letter-spacing: .02em }
+    .facts dd { margin: 0; color: var(--ink); min-width: 0 }
+    .facts dd .dim { color: var(--muted) }
+    .code {
+      display: inline-block;
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: .01em;
+      background: #f1f1f5;
+      color: #33333a;
+      border-radius: 6px;
+      padding: 1px 8px;
+      white-space: nowrap;
+      vertical-align: baseline;
+    }
+    .tel { color: var(--ink); font-weight: 500; white-space: nowrap }
+    .tel:hover { color: var(--accent-dark) }
+
+    .note {
+      margin-top: 16px;
+      padding: 11px 15px;
+      border-radius: 12px;
+      background: #f5f8fc;
+      color: #4b4b52;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .note b { color: var(--ink); font-weight: 600 }
+    .note.warn { background: #fff6e5; color: #6c4c07 }
+    .note.warn b { color: #6c4c07 }
+
+    /* Reference rows (section 3) */
+    .rows { padding: 6px 26px }
+    .row-item { padding: 18px 0; border-top: 1px solid var(--line) }
+    .row-item:first-child { border-top: 0 }
+    .row-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px }
+    .row-top h3 { font-size: 16.5px; font-weight: 600 }
+    .row-meta { margin-top: 6px; color: var(--ink); font-size: 14.5px }
+    .row-sub { margin-top: 2px; color: var(--muted); font-size: 14px }
+    .row-sub .sep { color: #c2c2c9; margin: 0 4px }
+
+    /* Alternative routes */
+    .alt h3 { font-size: 17px; font-weight: 700 }
+    .alt .alt-top { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center }
+    .alt .desc { margin-top: 8px; color: #3e3e44; font-size: 15px }
+    .alt .facts { margin-top: 16px; padding-top: 16px }
+    .alt.featured { border: 1px solid #cfe1f8; box-shadow: 0 2px 10px rgba(0, 102, 216, .06) }
+
+    /* Incentive table */
+    .table-wrap { margin-top: 16px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px }
+    table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 14px }
+    th, td { padding: 11px 14px; text-align: left; vertical-align: top; border-top: 1px solid var(--line) }
+    thead th { border-top: 0; background: #f7f8fb; color: var(--muted); font-size: 12.5px; font-weight: 600; letter-spacing: .02em; white-space: nowrap }
+    tbody th { font-weight: 600; color: var(--ink); white-space: nowrap }
+    td { color: #3e3e44 }
+    .source-line { margin-top: 12px; color: var(--muted); font-size: 13.5px }
+
+    /* Checkpoints */
+    .checkpoints { margin: 0; padding: 0; list-style: none; counter-reset: cp }
+    .checkpoints li { position: relative; padding: 16px 0 16px 40px; border-top: 1px solid var(--line); counter-increment: cp }
+    .checkpoints li:first-child { border-top: 0; padding-top: 4px }
+    .checkpoints li:last-child { padding-bottom: 2px }
+    .checkpoints li::before {
+      content: counter(cp);
+      position: absolute;
+      left: 0;
+      top: 16px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--soft);
+      color: var(--accent);
+      font-family: Inter, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+    .checkpoints li:first-child::before { top: 3px }
+    .checkpoints strong { display: block; font-size: 15.5px; font-weight: 600; line-height: 1.5 }
+    .checkpoints p { margin-top: 2px; color: #4b4b52; font-size: 14.5px }
+
+    /* Links */
+    .link-list { margin: 0; padding: 0; list-style: none }
+    .link-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 12px 0; border-top: 1px solid var(--line) }
+    .link-list li:first-child { border-top: 0; padding-top: 2px }
+    .link-list li:last-child { padding-bottom: 2px }
+    .link-list .name { min-width: 210px; font-size: 15px; font-weight: 600 }
+    .link-list .url { color: var(--accent); font-size: 13.5px; overflow-wrap: anywhere }
+    .disclaimer { margin-top: 14px; color: var(--muted); font-size: 13.5px; line-height: 1.6 }
+
+    /* Footer */
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 20px;
+      color: #65656b;
+      font-size: 12px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 720px) {
+      main { padding-top: 42px }
+      .site-head { grid-template-columns: 1fr; align-items: start }
+      .site-head nav { border-left: 0; padding: 0; }
+      .glance { grid-template-columns: 1fr }
+      .card { padding: 20px 18px }
+      .program { padding: 22px 18px }
+      .rows { padding: 4px 18px }
+      .facts { grid-template-columns: 1fr; gap: 2px }
+      .facts dt { margin-top: 10px }
+      .facts dt:first-of-type { margin-top: 0 }
+      .link-list .name { min-width: 0; width: 100% }
+    }
+  </style>
+</head>
+<body>
+  <main id="top">
+    <header class="site-head">
+      <div>
+        <p class="eyebrow">Yoojun &amp; Dad</p>
+        <h1>일요일 봉사 가이드</h1>
+      </div>
+      <nav aria-label="사이트 내비게이션">
+        <a href="/" target="_blank" rel="noopener noreferrer">← 홈</a>
+        <a href="https://eun-ho.com/" target="_blank" rel="noopener noreferrer">아빠 홈페이지 ↗</a>
+      </nav>
+    </header>
+
+    <p class="lede">초등학생 아들과 <strong>일요일마다 함께할 수 있는 용인 봉사활동</strong>을 1365 자원봉사포털 공고와 기관 안내를 바탕으로 정리했습니다.</p>
+    <p class="stamp">2027년 1월 1일 기준 조회 · 모집 현황과 조건은 바뀔 수 있습니다</p>
+
+    <ul class="jump" aria-label="섹션 바로가기">
+      <li><a href="#summary" target="_blank" rel="noopener noreferrer">바로 확인</a></li>
+      <li><a href="#sunday" target="_blank" rel="noopener noreferrer">일요일 후보</a></li>
+      <li><a href="#nearby" target="_blank" rel="noopener noreferrer">동백·인근</a></li>
+      <li><a href="#alternatives" target="_blank" rel="noopener noreferrer">대안 루트</a></li>
+      <li><a href="#checkpoints" target="_blank" rel="noopener noreferrer">1365 체크포인트</a></li>
+      <li><a href="#links" target="_blank" rel="noopener noreferrer">링크·출처</a></li>
+    </ul>
+
+    <!-- 1. 요약 -->
+    <section id="summary">
+      <h2 class="sec-label"><span class="idx">01</span>바로 확인</h2>
+      <div class="card">
+        <p class="summary-lead">2027년 1월 기준, 용인 1365에 올라온 <strong>일요일</strong> 프로그램은 대부분 <strong>성인</strong> 또는 <strong>청소년(중·고등학생)</strong> 중심입니다. 초등학생인 유준이와 함께 가려면 <strong>신청 전에 전화로 보호자 동반 가능 여부를 확인</strong>하는 것이 안전합니다.</p>
+        <ul class="check-list">
+          <li><strong>보호자 동반 미성년자 가능을 명시한 곳</strong>은 코리안독스 레인보우쉼터가 대표적입니다.</li>
+          <li><strong>주말 정기(토·일) 프로그램</strong>은 아름다운가게 용인수지점입니다. 초등학생 동반은 전화 문의가 필요합니다.</li>
+        </ul>
+        <div class="glance">
+          <div class="glance-item">
+            <span class="tag ok">보호자 동반 가능 명시</span>
+            <strong>코리안독스 레인보우쉼터</strong>
+            <p>유기동물 돌봄 · 주말·공휴일 11:00~14:00 · 미성년자는 보호자 동반 시 가능(사전 연락 필수)</p>
+          </div>
+          <div class="glance-item">
+            <span class="tag ask">주말 정기 토·일</span>
+            <strong>아름다운가게 용인수지점</strong>
+            <p>매장운영 지원 · 토·일 선택(오전 10:00~14:00 / 오후 14:00~18:00) · 초등 동반은 전화 문의</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 일요일 참여 후보 -->
+    <section id="sunday">
+      <h2 class="sec-label"><span class="idx">02</span>일요일 참여 후보 · 핵심 추천</h2>
+      <p class="sec-note">둘 다 일요일에 활동하는 곳이지만, 초등학생 참여는 각각 사전 확인이 필요합니다.</p>
+
+      <article class="card program">
+        <div class="prog-head">
+          <span class="mark" aria-hidden="true">1</span>
+          <h3>사단법인 코리안독스 레인보우쉼터<span class="sub">유기동물 돌봄</span></h3>
+        </div>
+        <div class="badges">
+          <span class="tag ok">보호자 동반 가능 명시</span>
+        </div>
+        <dl class="facts">
+          <dt>1365 등록번호</dt>
+          <dd><span class="code">3568760</span></dd>
+          <dt>기간</dt>
+          <dd>2026.12.01 ~ 2027.02.28 <span class="dim">(모집 중)</span></dd>
+          <dt>요일·시간</dt>
+          <dd>매일 · 주말·공휴일 <strong>11:00~14:00</strong><span class="dim"> / 평일 10:00~13:00</span></dd>
+          <dt>장소</dt>
+          <dd>용인시 처인구 이동읍 이원로601번길 97-12, 레인보우쉼터</dd>
+          <dt>대상</dt>
+          <dd>성인 기본 · <strong>미성년자는 보호자 동반 시 가능</strong> <span class="dim">(방문 전 사전 연락 필수)</span></dd>
+          <dt>활동</dt>
+          <dd>유기견 보호소 견사 청소, 교감 및 입양 홍보</dd>
+          <dt>신청·문의</dt>
+          <dd>1365에서 신청 후 인스타그램 <a class="link" href="https://www.instagram.com/kdsrescue/" target="_blank" rel="noopener noreferrer">@kdsrescue</a> DM 발송 필수 · <a class="tel" href="tel:070-7559-7754">070-7559-7754</a></dd>
+        </dl>
+        <p class="note warn"><b>유의</b> · 중·대형견이 많으므로 초등학생 동반 가능 여부와 안전한 활동 범위를 미리 문의하는 것을 권장합니다.</p>
+      </article>
+
+      <article class="card program">
+        <div class="prog-head">
+          <span class="mark" aria-hidden="true">2</span>
+          <h3>아름다운가게 용인수지점<span class="sub">매장운영 활동지원</span></h3>
+        </div>
+        <div class="badges">
+          <span class="tag ask">주말 토·일 정기</span>
+          <span class="tag no">초등 동반 문의</span>
+        </div>
+        <dl class="facts">
+          <dt>1365 등록번호</dt>
+          <dd>오전 <span class="code">3560399</span> <span class="dim">(10:00~14:00)</span> / 오후 <span class="code">3560398</span> <span class="dim">(14:00~18:00)</span></dd>
+          <dt>기간</dt>
+          <dd>2027.01.01 ~ 2027.02.28 <span class="dim">(모집 중)</span> · 주 1회 최소 4시간, 최소 2회 이상 <span class="dim">(일회성 불가)</span></dd>
+          <dt>요일</dt>
+          <dd>토·일 선택</dd>
+          <dt>장소</dt>
+          <dd>용인시 수지구 수지로342번길 15 (풍덕천동) 101호</dd>
+          <dt>대상</dt>
+          <dd>청소년 · 성인 <span class="dim">— 초등학생 보호자 동반 가능 여부는 전화 사전협의 시 확인 필요</span></dd>
+          <dt>활동</dt>
+          <dd>재사용 나눔가게 운영 지원 (매장 청소, 물품 정리정돈, 판매·기부자 응대)</dd>
+          <dt>신청·문의</dt>
+          <dd>신청 전 매장 전화 사전협의 필수 <a class="tel" href="tel:031-262-1119">031-262-1119</a> + 온라인 교육 수료 <a class="link" href="https://www.beautifulstore.org/order" target="_blank" rel="noopener noreferrer">beautifulstore.org/order</a></dd>
+        </dl>
+        <p class="note"><b>참고</b> · 일회성 참여는 불가하고 최소 2회 이상 참여해야 하므로, 먼저 매장에 초등학생 동반 가능 여부를 문의하세요.</p>
+      </article>
+    </section>
+
+    <!-- 3. 동백·인근 -->
+    <section id="nearby">
+      <h2 class="sec-label"><span class="idx">03</span>동백·인근 일요일 봉사처 · 참고</h2>
+      <p class="sec-note">집 근처에도 일요일(또는 주말) 프로그램이 있지만, 현재 공고 기준으로는 성인 또는 대학생만 대상입니다.</p>
+      <div class="card rows">
+        <div class="row-item">
+          <div class="row-top">
+            <h3>동백청소년문화의집 안내데스크</h3>
+            <span class="tag no">대학생 대상</span>
+          </div>
+          <p class="row-meta"><span class="code">3569344</span> · 일요일 11:00~16:00</p>
+          <p class="row-sub">기흥구 동백중앙로 222, 동백미르휴먼센터 4층<span class="sep">·</span><a class="tel" href="tel:031-328-9772">031-328-9772</a></p>
+          <p class="row-sub">현재 공고는 대학생(19~30세) 대상입니다.</p>
+        </div>
+        <div class="row-item">
+          <div class="row-top">
+            <h3>동백어르신요양원 생활편의지원</h3>
+            <span class="tag no">성인 대상</span>
+          </div>
+          <p class="row-meta"><span class="code">3564337</span> · 토·일 09:00~17:00</p>
+          <p class="row-sub">기흥구 동백중앙로 273, 훼미리프라자Ⅱ 4층<span class="sep">·</span><a class="tel" href="tel:031-283-3877">031-283-3877</a></p>
+          <p class="row-sub">현재 공고는 성인 대상입니다.</p>
+        </div>
+        <div class="row-item">
+          <div class="row-top">
+            <h3>용인시동물보호센터 돌봄견사 청소·산책</h3>
+            <span class="tag warn">20세 이상 성인 전용</span>
+          </div>
+          <p class="row-meta"><span class="code">3564812</span> · 금·토·일 09:00~12:00</p>
+          <p class="row-sub">처인구 중부대로 1074-1<span class="sep">·</span><a class="tel" href="tel:031-6193-3470">031-6193-3470</a></p>
+          <p class="row-sub"><b>자녀·지인 동반 불가가 명시</b>되어 있어 유준이와 함께 가기에는 맞지 않습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 대안 루트 -->
+    <section id="alternatives">
+      <h2 class="sec-label"><span class="idx">04</span>아들과 정기적으로 함께 하기 좋은 대안 루트</h2>
+      <p class="sec-note">1365 공고만으로는 초등학생 동반이 어려울 수 있어, 센터에 직접 문의하거나 가족 단위 봉사 프로그램을 노리는 방법도 함께 정리했습니다.</p>
+
+      <article class="card alt featured">
+        <div class="alt-top">
+          <h3>용인시자원봉사센터 직접 문의</h3>
+          <span class="tag ok">가장 빠른 길</span>
+        </div>
+        <p class="desc">초등학생·보호자 동반이 가능한 일요일 봉사처와 가족봉사단 모집 여부를 전화로 확인해 보세요.</p>
+        <dl class="facts">
+          <dt>전화</dt>
+          <dd><strong>1544-7115 (내선 22)</strong> · <a class="tel" href="tel:031-629-7757">031-629-7757</a></dd>
+          <dt>홈페이지</dt>
+          <dd><a class="link" href="https://www.yongin1365.or.kr" target="_blank" rel="noopener noreferrer">www.yongin1365.or.kr</a></dd>
+          <dt>위치</dt>
+          <dd>용인시 처인구 중부대로 1199, 용인시청 제2별관</dd>
+          <dt>운영</dt>
+          <dd>평일 09:00~18:00 <span class="dim">(점심 12:00~13:00, 주말·공휴일 제외)</span></dd>
+          <dt>확인 추천</dt>
+          <dd>초등학생·보호자 동반 가능한 일요일 봉사처, 가족봉사단 모집 여부</dd>
+        </dl>
+      </article>
+
+      <article class="card alt">
+        <div class="alt-top">
+          <h3>용인시자원봉사센터 인센티브 안내</h3>
+          <span class="tag no">포스터 요약</span>
+        </div>
+        <p class="desc">센터가 안내한 봉사자 인센티브입니다. 소속센터가 용인시이고 전년도 우수봉사자(연 100시간 이상)인 경우가 기준입니다.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">지원 내용</th><th scope="col">기준</th><th scope="col">규모</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">가족사진 촬영</th><td>용인시 소속 · 전년도 우수봉사자(연 100시간 이상)</td><td>4가족 선정, 50만 원 상당</td></tr>
+              <tr><th scope="row">예방접종비</th><td>위 기준</td><td>최대 5만 원</td></tr>
+              <tr><th scope="row">지역화폐</th><td>위 기준</td><td>최대 5만 원</td></tr>
+              <tr><th scope="row">간병비 지원</th><td>연 300시간 또는 누적 1,600시간 이상</td><td>최대 60만 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="source-line">포스터 요약이라 세부 조건은 <a class="link" href="https://yongin1365.or.kr/www/contents.do?key=959" target="_blank" rel="noopener noreferrer">인센티브 안내 페이지</a>나 센터에 확인하세요.</p>
+      </article>
+
+      <article class="card alt">
+        <div class="alt-top">
+          <h3>용인시가족센터 「다가감 가족봉사단」</h3>
+          <span class="tag ok">부모·자녀 참여형</span>
+        </div>
+        <p class="desc">탄천 탐조·환경정화 플로깅 등 부모와 자녀가 함께 참여하는 가족 봉사 프로그램입니다. 2026년 12월 활동이 확인되며, 2027년 모집 일정은 용인시가족센터에 확인이 필요합니다.</p>
+      </article>
+
+      <article class="card alt">
+        <div class="alt-top">
+          <h3>처인드리미봉사단 환경정화 플로깅</h3>
+          <span class="tag ask">토요일 · 초등 동반 확인</span>
+        </div>
+        <dl class="facts">
+          <dt>1365 등록번호</dt>
+          <dd><span class="code">3562122</span></dd>
+          <dt>일정</dt>
+          <dd>매월 셋째 주 <strong>토요일</strong> 10:00~13:00 <span class="dim">(2027.01.16 / 02.20 / 03.20)</span></dd>
+          <dt>장소</dt>
+          <dd>용인시청역 1번 출구</dd>
+          <dt>대상</dt>
+          <dd>청소년·성인 <span class="dim">(초등 동반 여부는 사전 확인)</span></dd>
+          <dt>문의</dt>
+          <dd><a class="tel" href="tel:010-9797-0701">010-9797-0701</a></dd>
+        </dl>
+        <p class="note"><b>참고</b> · 일요일이 아니라 토요일 오전 프로그램입니다.</p>
+      </article>
+    </section>
+
+    <!-- 5. 1365 체크포인트 -->
+    <section id="checkpoints">
+      <h2 class="sec-label"><span class="idx">05</span>초등학생 1365 이용 체크포인트</h2>
+      <div class="card">
+        <ol class="checkpoints">
+          <li>
+            <strong>가입 가능</strong>
+            <p>초등학생도 1365 가입이 가능합니다. 만 14세 미만은 본인인증 단계에서 보호자 동의가 필수입니다.</p>
+          </li>
+          <li>
+            <strong>인정 시간</strong>
+            <p>휴업일(일요일·방학) 기준 1일 최대 8시간 이내이며, 실제 활동 시간만 인정됩니다.</p>
+          </li>
+          <li>
+            <strong>학교 연계</strong>
+            <p>가입·부가정보에서 '개인정보 제3자 제공 동의(봉사실적 연계)'를 켜 두면 교육부 NEIS로 자동 연계됩니다. 초등 생기부 봉사활동 실적 칸까지 포함됩니다.</p>
+          </li>
+          <li>
+            <strong>취소 주의</strong>
+            <p>'승인' 상태 이후의 취소는 '취소요청' 처리가 필요하므로 일정을 확정한 뒤 신청하세요.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. 링크 & 출처 -->
+    <section id="links">
+      <h2 class="sec-label"><span class="idx">06</span>외부 링크 &amp; 출처</h2>
+      <div class="card">
+        <ul class="link-list">
+          <li><span class="name">1365 자원봉사포털</span><a class="url" href="https://www.1365.go.kr" target="_blank" rel="noopener noreferrer">https://www.1365.go.kr</a></li>
+          <li><span class="name">용인시자원봉사센터</span><a class="url" href="https://www.yongin1365.or.kr" target="_blank" rel="noopener noreferrer">https://www.yongin1365.or.kr</a></li>
+          <li><span class="name">용인시자원봉사센터 인센티브 안내</span><a class="url" href="https://yongin1365.or.kr/www/contents.do?key=959" target="_blank" rel="noopener noreferrer">https://yongin1365.or.kr/www/contents.do?key=959</a></li>
+          <li><span class="name">아름다운가게 온라인 교육</span><a class="url" href="https://www.beautifulstore.org/order" target="_blank" rel="noopener noreferrer">https://www.beautifulstore.org/order</a></li>
+          <li><span class="name">코리안독스 인스타그램</span><a class="url" href="https://www.instagram.com/kdsrescue/" target="_blank" rel="noopener noreferrer">https://www.instagram.com/kdsrescue/</a></li>
+        </ul>
+        <p class="disclaimer">기준일 2027년 1월 1일. 실제 모집 현황과 마감·연령 조건은 1365에서 프로그램 등록번호로 검색해 다시 확인하세요.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2027 Yoojun &amp; Dad · 기준일 2027년 1월 1일</span>
+      <a href="#top" target="_blank" rel="noopener noreferrer">맨 위로 ↑</a>
+    </footer>
+  </main>
+</body>
+</html>
